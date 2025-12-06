@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Priyansh Gaur - Portfolio</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f4f4f4;
+        }
+        header {
+            background: #222;
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+        }
+        .content {
+            max-width: 800px;
+            margin: auto;
+            padding: 20px;
+        }
+        h2 { color: #222; }
+        .section {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+        }
+        ul { line-height: 1.8; }
+        .footer {
+            text-align: center;
+            padding: 20px;
+            background: #222;
+            color: white;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Priyansh Gaur</h1>
+    <p>Website Designer | Content Writer | Researcher</p>
+</header>
+
+<div class="content">
+
+    <div class="section">
+        <h2>About Me</h2>
+        <p>
+            Hi, I'm Priyansh Gaur. I am passionate about website design, content writing, and online research.  
+            With 6 to 7 months of experience, I aim to deliver clean, useful and creative work that helps others grow.
+        </p>
+    </div>
+
+    <div class="section">
+        <h2>Skills</h2>
+        <ul>
+            <li>Website Design</li>
+            <li>Content Writing</li>
+            <li>Research & Analysis</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>Experience</h2>
+        <p>6–7 months of practical experience in website designing, writing, and research projects.</p>
+    </div>
+
+    <div class="section">
+        <h2>Contact</h2>
+        <p>Email: <strong>gaurpriyansh283@gmail.com</strong></p>
+    </div>
+
+</div>
+
+<footer class="footer">
+    © 2025 Priyansh Gaur | All rights reserved.
+</footer>
+
+</body>
+</html>
